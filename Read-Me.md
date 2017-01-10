@@ -7,3 +7,5 @@ L'architecture web est la suivante :
 
 Ainsi lorsque l'utilisateur souhaite ajouter un plan (fichier CSV issu d'autocad), l'interface web va interroger la BDD par le biais du fichier Php.
 
+
+
