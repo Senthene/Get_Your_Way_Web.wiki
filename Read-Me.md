@@ -6,7 +6,6 @@
 - [Introduction](#introduction)
 - [Installation et démarrage de l'interface Web](#installation)
 - [Utilisation](#utilisation)
-- [API](#api)
 - [A venir](#avenir)
 - [License](#license)
 
@@ -21,22 +20,17 @@ Cette solution se décompose en deux outils:
 ## Installation et démarrage de l'interface WEB
 
 La source de l'application mobile est disponible sur cet espace GIT.
-Pour pouvoir la lancer, un device android est nécessaire. La version XXXXXX est à minima recommandée.
+Pour pouvoir la lancer, un device android est nécessaire.
 Il existe tout de même la possibilité d'avoir accès à un émulateur, la solution la plus simple et efficace étant l'installation à partir de l'IDE Android Studio.
 
 ## Utilisation
 
 L'utilisation de l'application est assez intuitive étant donnée qu'elle a été développée en prenant en compte les spécificité de l'utilisateur qui n'est pas forcément digital native.
 La prise en main est simple et permet d'accéder à plusieurs fonctionnalités:
-- XXXXXXXXXX
-- XXXXXXXXXX
-- XXXXXXXXXX
-- XXXXXXXXXX
+- Flashage d'un QR code
+- Soumission des points d'arrivé et de départ
+- Determination du chemin le plus court
 
-## API
-
-Une API permettant XXXXXXXXXXXX est en cours de développement.
-Elle sera disponible sur XXXXXXXX.
 
 ## A venir
 
