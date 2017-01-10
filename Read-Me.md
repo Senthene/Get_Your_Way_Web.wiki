@@ -3,7 +3,7 @@
 
 ## Table des Matières
 
-- [Introduction](#Introduction)
+- [Introduction](#introduction)
 - [Installation et démarrage de l'interface Web](#installation)
 - [Utilisation](#utilisation)
 - [API](#api)
