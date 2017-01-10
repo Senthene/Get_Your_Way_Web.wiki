@@ -27,12 +27,8 @@ Il existe tout de même la possibilité d'avoir accès à un émulateur, la solu
 
 L'utilisation de l'application est assez intuitive étant donnée qu'elle a été développée en prenant en compte les spécificité de l'utilisateur qui n'est pas forcément digital native.
 La prise en main est simple et permet d'accéder à plusieurs fonctionnalités:
-- Flashage d'un QR code
 - Insertion d'un plan à partir de l'interface web
 - Restitution du plan
-- Soumission des points d'arrivé et de départ
-- Determination du chemin le plus court
-
 
 ## A venir
 
