@@ -1,4 +1,32 @@
-Read Me
+# Read Me - Find Your Way (Interface Web)
+
+
+## Table des Matières
+
+- [Introduction](#introduction)
+- [installation](#installation)
+- [Démarrage](#demarrage)
+- [Utilisation](#utilisation)
+- [API](#api)
+- [A venir](#avenir)
+- [License](#license)
+
+## Introduction
+
+## Installation
+
+## Démarrage
+
+## Utilisation
+
+## API
+
+## A venir
+
+## License
+
+[Find your Way © BDC Corp.](../LICENSE)
+
 
 L'architecture web est la suivante : 
  ¤ Interface web (html/css/javascript)
