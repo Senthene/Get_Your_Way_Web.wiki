@@ -19,9 +19,14 @@ Cette solution se décompose en deux outils:
 
 ## Installation et démarrage de l'interface WEB
 
+Actuellement une version est disponible en ligne à cette adresse : http://getyourway.fr
+Cette première version comporte la lecture d'une carte au format (DXF) généré par Autocad.
+Cette lecture consiste à convertir ce fichier DXF en SVG. La conversion s’appuie sur une librairie nommée "dxf2svg2kicad" que nous exploitée et réadaptée à nos besoins.
+
 La source de l'application mobile est disponible sur cet espace GIT.
 Pour pouvoir la lancer, un device android est nécessaire.
 Il existe tout de même la possibilité d'avoir accès à un émulateur, la solution la plus simple et efficace étant l'installation à partir de l'IDE Android Studio.
+
 
 ## Utilisation
 
@@ -32,7 +37,8 @@ La prise en main est simple et permet d'accéder à plusieurs fonctionnalités:
 
 ## A venir
 
-Comme précisé dans la partie "ISSUE" de cette branche GITHUB, certaines fonctionnalités n'on' pu être développées dans cette première version de l'application et devront être prise en charge lors de prochain déploiement 
+Comme précisé dans la partie "ISSUE" de cette branche GITHUB, certaines fonctionnalités n'on' pu être développées dans cette première version de l'application et devront être prise en charge lors de prochain déploiement.
+Nous souhaitons interagir les donnéees converties dans l'interface web avec l'application smartphone.
 
 ## License
 
